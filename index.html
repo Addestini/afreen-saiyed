@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Afreen Saiyed — Skills That Pay For Life</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afreen Saiyed - Learn, Earn &amp; Shine ✨ | Women-Only Community</title>
+  <meta name="description" content="Join 10K+ women. Afreen Saiyed helps homemakers learn digital skills and grow online. Start today!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- META PIXEL — Replace PIXEL_ID both places -->
   <script>
@@ -223,40 +225,59 @@
 
     @keyframes shake{0%,100%{transform:translateX(0)}15%{transform:translateX(-5px)}30%{transform:translateX(5px)}45%{transform:translateX(-3px)}60%{transform:translateX(3px)}75%{transform:translateX(-2px)}90%{transform:translateX(2px)}}
   </style>
+  <style>
+    /* extra blocks in the same Afreen design language */
+    .sec{padding:44px 20px;}
+    .sec-center{text-align:center;max-width:680px;margin:0 auto 24px;}
+    .emoji-ic{font-size:2rem;line-height:1;margin-bottom:10px;}
+    .b-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:900px;margin:0 auto;}
+    .about-photo{max-width:420px;margin:0 auto 24px;border-radius:20px;overflow:hidden;box-shadow:0 32px 80px rgba(15,76,76,0.25);border:4px solid rgba(255,255,255,0.15);}
+    .about-photo img{width:100%;display:block;height:auto;}
+    .coach-block p+p{margin-top:10px;}
+    .single-video{max-width:340px;margin:0 auto 20px;}
+    .live-card{max-width:900px;margin:20px auto 0;background:var(--white);border-radius:20px;padding:28px 24px;border-left:4px solid var(--coral);}
+    .live-card h3{font-family:'Fraunces',serif;font-size:1.4rem;color:var(--teal);margin-bottom:8px;}
+    .live-card h4{font-size:14px;font-weight:700;color:var(--teal);margin:14px 0 8px;}
+    .live-card p,.live-card li{font-size:13px;color:var(--text2);line-height:1.7;}
+    .live-card ul,.live-card ol{padding-left:18px;}
+    .live-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+    .live-note{background:var(--cream2);border-radius:12px;padding:14px 16px;margin-top:16px;}
+    .cta-single{max-width:560px;margin:0 auto;}
+    .how-grid{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px;}
+    .how-chip{background:var(--cream);border-radius:10px;padding:10px 14px;font-size:14px;color:var(--text2);}
+    .how-chip strong{color:var(--text);}
+    .form-note{font-size:11px;color:var(--text3);text-align:center;margin-top:10px;}
+    .form-note a{color:var(--teal);}
+    .privacy-box ul{padding-left:18px;margin:0;}
+    .privacy-box li{color:var(--text2);font-size:12px;line-height:1.7;}
+    .privacy-sec{background:var(--white);padding:44px 20px;}
+    .privacy-inner{max-width:760px;margin:0 auto;}
+    .privacy-inner .pp-date{font-size:12px;color:var(--text3);margin-bottom:14px;}
+    .privacy-inner h3{font-family:'Fraunces',serif;font-size:1.1rem;font-weight:700;color:var(--teal);margin:20px 0 8px;}
+    .privacy-inner p,.privacy-inner li{font-size:14px;color:var(--text2);line-height:1.75;}
+    .privacy-inner ul{padding-left:20px;}
+    .privacy-inner strong{color:var(--text);}
+    footer .foot-link{display:inline-block;margin:6px 0 10px;text-decoration:underline;}
+    @media(max-width:640px){.b-grid3{grid-template-columns:1fr;}.live-cols{grid-template-columns:1fr;}}
+  </style>
 </head>
 <body>
-
-<!-- PRIVACY MODAL -->
-<div class="modal-overlay" id="privacyModal">
-  <div class="privacy-box">
-    <button class="modal-close" onclick="closeModal('privacyModal')">×</button>
-    <h3>Information We Collect</h3>
-    <p>We collect your name, phone number, and details you share through WhatsApp or our contact form.</p>
-    <h3>How We Use It</h3>
-    <p>Used only to communicate about our training programs and provide support.</p>
-    <h3>Data Protection</h3>
-    <p>Your data is never sold or shared for marketing purposes.</p>
-    <h3>Your Rights</h3>
-    <p>You may access, correct, or delete your information at any time.</p>
-    <p class="privacy-footer">By using our services, you agree to this policy. Last updated: 2024</p>
-  </div>
-</div>
 
 <!-- FORM MODAL -->
 <div class="modal-overlay" id="formModal">
   <div class="form-box">
     <button class="modal-close" onclick="closeModal('formModal')">×</button>
-    <div class="form-box-title">Let's Begin</div>
-    <!-- CHANGE: client name -->
-    <div class="form-box-sub">Afreen will reach out within 24 hrs</div>
-    <input type="hidden" id="formSource" value=""/>
-    <div class="fgroup"><label>Full Name *</label><input type="text" id="m-name" placeholder="Your full name"/></div>
-    <div class="fgroup"><label>Phone *</label><input type="tel" id="m-phone" placeholder="10-digit number" maxlength="10" inputmode="numeric"/></div>
+    <div class="form-box-title">🚀 Start Your Journey</div>
+    <div class="form-box-sub">Fill details to get started</div>
+    <input type="hidden" id="formSource" value="">
+    <div class="fgroup"><label>Full Name *</label><input type="text" id="m-name" placeholder="Your full name"></div>
+    <div class="fgroup"><label>Phone *</label><input type="tel" id="m-phone" placeholder="10-digit number" maxlength="10" inputmode="numeric"></div>
     <div class="frow">
-      <div class="fgroup"><label>Age *</label><input type="number" id="m-age" placeholder="Age" min="15" max="60"/></div>
+      <div class="fgroup"><label>Age *</label><input type="number" id="m-age" placeholder="Age" min="18" max="65"></div>
       <div class="fgroup"><label>Gender *</label><select id="m-gender"><option value="">Select</option><option>Female</option><option>Male</option><option>Other</option></select></div>
     </div>
-    <div class="fgroup"><label>Profession *</label><select id="m-profession"><option value="">Select</option><option>Student</option><option>Housewife</option><option>Working Professional</option><option>Other</option></select></div>
+    <div class="fgroup"><label>Profession *</label><select id="m-profession"><option value="">Select Profession</option><option>Student</option><option>Housewife</option><option>Working Professional</option><option>Other</option></select></div>
+    <p class="form-note">By submitting, you agree to our <a href="#privacy" onclick="closeModal('formModal')">Privacy Policy</a>.</p>
     <button class="form-send-btn" id="sendBtn" onclick="submitForm()">📲 Send to WhatsApp</button>
     <div class="form-status" id="formStatus"></div>
   </div>
@@ -264,48 +285,25 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-tag"><div class="tag-blink"></div>Digital Skills Coach</div>
-  <h1 class="hero-h"><span class="counter coral" data-target="10000" data-suffix="+">0+</span> Lives Transformed</h1>
-  <p class="hero-sub">Stop dreaming about financial freedom — start building it. Real skills, real income, real results.</p>
-  <div class="hero-pills">
-    <!-- CHANGE: numbers -->
-    <div class="hero-pill"><strong class="counter" data-target="2000" data-suffix="+">0+</strong> Students Trained</div>
-    <div class="hero-pill"><strong class="counter" data-target="100000" data-prefix="₹" data-suffix="+">₹0+</strong> Monthly Income</div>
-    <div class="hero-pill"><strong class="counter" data-target="3" data-suffix="+">0+</strong> Years of Mentoring</div>
-  </div>
+  <div class="hero-tag"><div class="tag-blink"></div>🚺 Women Only Community</div>
+  <h1 class="hero-h">Join <span class="counter coral" data-target="10000" data-suffix="+">0+</span> Women</h1>
+  <p class="hero-sub">Rising Together • From Homemaker to Online Money Maker</p>
   <div class="hero-arc"></div>
 </section>
 
-<!-- JOURNEY -->
-<section class="journey-sec">
-  <p class="sec-label" style="text-align:center">My Story</p>
-  <h2 class="sec-h" style="text-align:center">See My <em>Journey</em></h2>
-  <p class="sec-p" style="text-align:center;max-width:440px;margin:0 auto">From a complete beginner to building India's most dedicated skills community — here's my story.</p>
-  <div class="journey-frame sr">
-    <!-- CHANGE: replace JOURNEY_IMAGE_URL with imgbb Direct Link -->
-    <img src="https://res.cloudinary.com/ch0ooyne/image/upload/f_auto,q_auto/WhatsApp_Image_2026-08-21_at_16.00.29.jpeg" alt="My Journey" onerror="this.parentElement.innerHTML='<div class=journey-ph>📸 Add your image URL</div>'"/>
-  </div>
-  <div style="text-align:center;margin-top:24px;" class="sr">
-    <button class="btn-coral" style="margin:0 auto;" onclick="openFormModal('Connect Button')">📲 Connect on WhatsApp</button>
-  </div>
-</section>
-
-<!-- COACH -->
+<!-- ABOUT + MENTOR PIC -->
 <section class="coach-sec">
   <div class="sr" style="max-width:560px;margin:0 auto;text-align:center;">
-    <p class="sec-label" style="color:rgba(255,255,255,0.4)">Your Mentor</p>
-    <!-- CHANGE: client name -->
-    <h2 class="coach-name">Hi, I'm<br/><em>Afreen Saiyed</em></h2>
-    <div class="coach-chips">
-      <div class="coach-chip">Skills Coach</div>
-      <div class="coach-chip">Entrepreneur</div>
-      <div class="coach-chip">Freelancer</div>
-    </div>
+    <div class="about-photo"><img src="https://res.cloudinary.com/ch0ooyne/image/upload/f_auto,q_auto/WhatsApp_Image_2026-08-21_at_16.00.29.jpeg" alt="Afreen Saiyed - Full Photo" loading="lazy"></div>
+    <p class="sec-label" style="color:rgba(255,255,255,0.4)">💫 Your Coach</p>
+    <h2 class="coach-name">Hi, I'm<br><em>Afreen Saiyed</em></h2>
     <div class="coach-block">
-      <p>"I built my income from scratch using digital skills — no fancy degree, no connections, just the right knowledge. Now I want to hand you that same knowledge."</p>
-      <!-- CHANGE: client name -->
-      <cite>— Afreen Saiyed</cite>
+      <p>I'm a Freelancer &amp; Mentor I guide so many girls and Housewife to become self independent</p>
+      <p>now they are growing every day - My vision is helping Housewife's and all girls to make self dependent</p>
+      <p>if you also want to grow and want to know more about me and my work</p>
+      <p>so you can message me on WhatsApp 👇</p>
     </div>
+    <button class="btn-coral" style="margin:0 auto;" onclick="openFormModal('About Section')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> Connect on WhatsApp</button>
   </div>
 </section>
 
@@ -313,153 +311,231 @@
 <div class="stats-sec sr">
   <div class="stats-inner">
     <!-- CHANGE: data-target numbers -->
-    <div class="stat-col"><div class="stat-v counter" data-target="2000" data-suffix="+">0+</div><div class="stat-l">Students</div></div>
-    <div class="stat-col"><div class="stat-v counter" data-target="100000" data-prefix="₹" data-suffix="+">₹0+</div><div class="stat-l">Monthly Income</div></div>
-    <div class="stat-col"><div class="stat-v counter" data-target="3" data-suffix="+">0+</div><div class="stat-l">Years</div></div>
+    <div class="stat-col"><div class="stat-v counter" data-target="3" data-suffix="+">0+</div><div class="stat-l">Years Experience</div></div>
+    <div class="stat-col"><div class="stat-v counter" data-target="2000" data-suffix="+">0+</div><div class="stat-l">Students Helped</div></div>
+    <div class="stat-col"><div class="stat-v counter" data-target="100000" data-prefix="₹">₹0</div><div class="stat-l">Monthly Earning</div></div>
   </div>
 </div>
 
-
-
-
-<!-- MEDIA — VIDEOS + PHOTOS -->
-<section class="media-sec">
-  <div class="media-tag">🎥 Watch & See</div>
-  <h2 class="media-head">Student Stories & Results</h2>
-  <p class="media-sub">Real videos and moments from real students.</p>
-
-  <div class="videos-grid">
-    <div class="video-slot">
-      <!-- CHANGE: paste YouTube embed URL as src e.g. https://www.youtube.com/embed/VIDEO_ID -->
-      <iframe src="https://www.youtube-nocookie.com/embed/kt2FMsLPkG4?rel=0&playsinline=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" style="width:100%;height:100%;border:none;border-radius:12px;"></iframe>
-    </div>
-    <div class="video-slot">
-      <iframe src="https://www.youtube-nocookie.com/embed/lZo8Y93165I?rel=0&playsinline=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" style="width:100%;height:100%;border:none;border-radius:12px;"></iframe>
-    </div>
-    <div class="video-slot">
-      <iframe src="https://www.youtube-nocookie.com/embed/dwWaAh7UOuE?rel=0&playsinline=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" style="width:100%;height:100%;border:none;border-radius:12px;"></iframe>
-    </div>
-    <div class="video-slot">
-      <iframe src="https://www.youtube-nocookie.com/embed/POTCwm1pRxM?rel=0&playsinline=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" style="width:100%;height:100%;border:none;border-radius:12px;"></iframe>
-    </div>
-  </div>
-
-  <div class="photos-grid">
-    <div class="photo-slot">
-      <img src="https://res.cloudinary.com/ch0ooyne/image/upload/v1787309365/WhatsApp_Image_2026-08-21_at_16.08.13.jpg" alt="Result" onerror="this.parentElement.innerHTML='<div class=photo-slot-ph><span>📸</span>Add Photo 1</div>'"/>
-    </div>
-    <div class="photo-slot">
-      <img src="https://res.cloudinary.com/ch0ooyne/image/upload/v1787309526/WhatsApp_Image_2026-08-21_at_16.08.21.jpg" alt="Result" onerror="this.parentElement.innerHTML='<div class=photo-slot-ph><span>📸</span>Add Photo 2</div>'"/>
-    </div>
-  </div>
+<!-- INTRO VIDEO -->
+<section class="media-sec" style="text-align:center;">
+  <div class="media-tag">🎥 Watch</div>
+  <h2 class="media-head">🎥 Afreen ko suniye</h2>
+  <p class="media-sub">Ye video dekhiye aur khud samajhiye ki program kya hai aur kaise kaam karta hai.</p>
+  <div class="videos-grid" id="videosGrid" style="max-width:680px;margin:0 auto 16px;"></div>
 </section>
 
-<!-- BENEFITS -->
+<!-- SUCCESS STORIES -->
+<section class="test-sec">
+  <div class="test-header sr">
+    <p class="sec-label">✨ Success</p>
+    <h2 class="sec-h">✨ Real <em>Success Stories</em></h2>
+    <p class="sec-p">See authentic feedback from our thriving community</p>
+  </div>
+  <div class="marquee-outer"><div class="marquee-inner" id="marquee"></div></div>
+</section>
+
+<!-- STEPS -->
 <section class="benefits-sec">
   <div class="benefits-header sr">
-    <p class="sec-label">What You Get</p>
-    <h2 class="sec-h">Everything You Need<br/><em>To Start Earning</em></h2>
+    <p class="sec-label">How It Works</p>
+    <h2 class="sec-h">What Happens <em>When You Join?</em></h2>
   </div>
   <div class="benefits-grid">
-    <div class="b-card sr"><div class="b-num">01</div><div class="b-title">Personal Mentorship</div><p class="b-desc">Direct WhatsApp access to your coach. Real guidance whenever you need it.</p></div>
-    <div class="b-card sr" style="transition-delay:.07s"><div class="b-num">02</div><div class="b-title">Proven Training System</div><p class="b-desc">A complete blueprint — from zero knowledge to consistent income.</p></div>
-    <div class="b-card sr" style="transition-delay:.12s"><div class="b-num">03</div><div class="b-title">Live Community</div><p class="b-desc">Hundreds of active earners. Daily wins, support, and unstoppable momentum.</p></div>
-    <div class="b-card sr" style="transition-delay:.17s"><div class="b-num">04</div><div class="b-title">Income in Weeks</div><p class="b-desc">Not months. Most students see their first income within 30 days.</p></div>
+    <div class="b-card sr"><div class="b-num">01</div><div class="b-title">Instant Connection</div><p class="b-desc">Direct WhatsApp access to me</p></div>
+    <div class="b-card sr" style="transition-delay:.07s"><div class="b-num">02</div><div class="b-title">Complete Access</div><p class="b-desc">Proven step-by-step training system</p></div>
+    <div class="b-card sr" style="transition-delay:.12s"><div class="b-num">03</div><div class="b-title">Daily Mentorship</div><p class="b-desc">24/7 support &amp; community access</p></div>
+    <div class="b-card sr" style="transition-delay:.17s"><div class="b-num">04</div><div class="b-title">Start Earning</div><p class="b-desc">Begin from Week 1 confidently</p></div>
   </div>
-  <div class="benefits-cta sr">
-    <button class="btn-coral" style="margin:0 auto;" onclick="openFormModal('Get Started Button')">📲 Get Started Now</button>
-  </div>
+  <div class="benefits-cta sr"><button class="btn-coral" style="margin:0 auto;" onclick="openFormModal('Steps')">Get Started Now</button></div>
 </section>
 
-<!-- KNOW COACH -->
+<!-- KNOW YOUR COACH -->
 <section class="know-sec">
   <p class="sec-label">Numbers</p>
-  <h2 class="sec-h sr">The Track <em style="color:var(--coral)">Record</em></h2>
+  <h2 class="sec-h sr">Know Your <em style="color:var(--coral)">Coach</em></h2>
   <div class="know-grid sr">
     <!-- CHANGE: data-target -->
     <div class="know-row"><div><div class="know-val counter" data-target="3" data-suffix="+">0+</div><div class="know-lbl">Years of Experience</div></div><div class="know-ico">⭐</div></div>
-    <div class="know-row"><div><div class="know-val counter" data-target="1000" data-suffix="+">0+</div><div class="know-lbl">Entrepreneurs Created</div></div><div class="know-ico">🚀</div></div>
+    <div class="know-row"><div><div class="know-val counter" data-target="2000" data-suffix="+">0+</div><div class="know-lbl">Women Reached</div></div><div class="know-ico">👥</div></div>
   </div>
   <div class="now-card sr">
-    <div class="now-title">Your Turn Now ⚡</div>
+    <div class="now-title">🔥 Now it's YOUR time</div>
     <div class="now-grid">
       <!-- CHANGE: data-target -->
-      <div class="now-box"><div class="now-val counter" data-target="1600000" data-prefix="₹" data-format="full">₹0</div><div class="now-lbl">Earned by Students</div></div>
-      <div class="now-box"><div class="now-val counter" data-target="500" data-suffix="+">0+</div><div class="now-lbl">Earning ₹50K+</div></div>
+      <div class="now-box"><div class="now-val counter" data-target="1600000" data-prefix="₹">₹0</div><div class="now-lbl">Earned by Students</div></div>
+      <div class="now-box"><div class="now-val counter" data-target="500" data-suffix="+">0+</div><div class="now-lbl">Earning ₹50K–₹1L</div></div>
     </div>
   </div>
+</section>
+
+<!-- WHO IS IT FOR -->
+<section class="sec" style="background:var(--cream);">
+  <div class="sec-center sr">
+    <h2 class="sec-h">Ye aapke liye hai <em>agar…</em></h2>
+    <p class="sec-p">Assalamualaikum &amp; namaste. Ghar ki zimmedariyon ke saath kuch apna karna chahti hain? Aap sahi jagah aayi hain.</p>
+  </div>
+  <div class="b-grid3">
+    <div class="b-card sr"><div class="emoji-ic">🧕</div><div class="b-title">Housewives</div><p class="b-desc">Ghar sambhalte hue, apne time par, apni izzat aur tehzeeb ke saath seekhna aur kamana chahti hain.</p></div>
+    <div class="b-card sr" style="transition-delay:.07s"><div class="emoji-ic">👩‍🎓</div><div class="b-title">Students &amp; Girls</div><p class="b-desc">Padhai ke saath ek digital skill seekhna chahti hain taaki aage chalkar kisi par depend na rahein.</p></div>
+    <div class="b-card sr" style="transition-delay:.12s"><div class="emoji-ic">👩‍💻</div><div class="b-title">Fresh Start</div><p class="b-desc">Break ke baad dobara kaam shuru karna chahti hain aur samajh nahi aa raha ki kahan se shuru karein.</p></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="sec" style="background:#eef0ff;">
+  <div class="sec-center sr">
+    <h2 class="sec-h">Aap kaun si skills <em>seekh sakti hain</em></h2>
+    <p class="sec-p">Sab kuch step-by-step, bina kisi purane experience ke.</p>
+  </div>
+  <div class="b-grid3">
+    <div class="b-card sr"><div class="emoji-ic">📈</div><div class="b-title">Meta Ads</div><p class="b-desc">Facebook &amp; Instagram par ads chalana seekhna.</p></div>
+    <div class="b-card sr" style="transition-delay:.07s"><div class="emoji-ic">🔎</div><div class="b-title">Google Ads</div><p class="b-desc">Search ads ki basic se practical samajh.</p></div>
+    <div class="b-card sr" style="transition-delay:.12s"><div class="emoji-ic">🌐</div><div class="b-title">SEO</div><p class="b-desc">Website Google par kaise dikhe, ye seekhna.</p></div>
+    <div class="b-card sr"><div class="emoji-ic">🤖</div><div class="b-title">AI Videos</div><p class="b-desc">AI tools se reels aur short videos banana.</p></div>
+    <div class="b-card sr" style="transition-delay:.07s"><div class="emoji-ic">🎨</div><div class="b-title">Canva &amp; Graphic Design</div><p class="b-desc">Posts, posters aur logos design karna.</p></div>
+    <div class="b-card sr" style="transition-delay:.12s"><div class="emoji-ic">💻</div><div class="b-title">Website, Editing &amp; Content</div><p class="b-desc">Website design, video editing aur content creation.</p></div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="sec" style="background:var(--cream);">
+  <div class="sec-center sr"><h2 class="sec-h">Humari <em>soch</em></h2></div>
+  <div class="benefits-grid">
+    <div class="b-card sr"><div class="b-num"></div><div class="b-title">🤲 Halal mehnat, apni pehchaan</div><p class="b-desc">Aap apni mehnat aur hunar se kamayein. Ghar baithe, apni tehzeeb, parde aur ghar ke daayre me rehte hue bhi online kaam seekha ja sakta hai.</p></div>
+    <div class="b-card sr" style="transition-delay:.07s"><div class="b-num"></div><div class="b-title">👭 Women-only community</div><p class="b-desc">Yahan ladkiyan aur aurtein ek dusre ko seekhne me support karti hain, bina kisi judgement ke.</p></div>
+    <div class="b-card sr" style="transition-delay:.12s"><div class="b-num"></div><div class="b-title">⏰ Apne time par</div><p class="b-desc">Bachchon, ghar ya padhai ke baad jo time bache, usme seekhein. Koi dabav nahi.</p></div>
+    <div class="b-card sr" style="transition-delay:.17s"><div class="b-num"></div><div class="b-title">🧾 Seedhi baat</div><p class="b-desc">Result aapki mehnat, skill aur time par depend karta hai, isliye koi guarantee nahi di jaati. Join karne se pehle program aur training ke baare me sab kuch pooch sakti hain.</p></div>
+  </div>
+</section>
+
+<!-- SUPPORT & GUIDANCE -->
+<section class="sec" style="background:#eef0ff;">
+  <div class="sec-center sr">
+    <h2 class="sec-h">Support &amp; Guidance: <em>aap akeli nahi hain</em></h2>
+    <p class="sec-p">Naye kaam me sabse badi dikkat hoti hai "ab aage kya karun?". Isiliye har step par guidance di jaati hai.</p>
+  </div>
+  <div class="b-grid3">
+    <div class="b-card sr"><div class="emoji-ic">💬</div><div class="b-title">Personal WhatsApp Guidance</div><p class="b-desc">Aapka koi bhi sawal ho, seedha WhatsApp par poochh sakti hain. Aapko chatbot ya ticket ke bajaye ek insaan se baat karne ko milti hai.</p></div>
+    <div class="b-card sr" style="transition-delay:.07s"><div class="emoji-ic">🗺️</div><div class="b-title">Step-by-Step Roadmap</div><p class="b-desc">Pehle kya seekhna hai, phir kya, aur uske baad kya. Aapko clear plan milta hai, taaki confusion na ho.</p></div>
+    <div class="b-card sr" style="transition-delay:.12s"><div class="emoji-ic">🎓</div><div class="b-title">Mentorship</div><p class="b-desc">Aap kahan atak rahi hain, ye dekh kar guidance di jaati hai. Practice kaam, galtiyan sudharna aur next step batana is me shamil hai.</p></div>
+    <div class="b-card sr"><div class="emoji-ic">📞</div><div class="b-title">Group Calls</div><p class="b-desc">Weekly calls me sawal-jawab hote hain, naye tips milte hain aur doosri ladkiyon ke experience sunne ko milte hain.</p></div>
+    <div class="b-card sr" style="transition-delay:.07s"><div class="emoji-ic">👭</div><div class="b-title">Women-Only Community</div><p class="b-desc">Ek aisi jagah jahan aap bina jhijhak ke poochh sakti hain, seekh sakti hain aur ek dusre ka hausla badha sakti hain.</p></div>
+    <div class="b-card sr" style="transition-delay:.12s"><div class="emoji-ic">🤝</div><div class="b-title">Sab kuch pehle se clear</div><p class="b-desc">Join karne se pehle program aur training ke baare me jo bhi poochhna ho, WhatsApp par pooch sakti hain. Koi dabav nahi.</p></div>
+  </div>
+  <div class="live-card sr">
+    <h3>📅 Live Learning Meetings: sirf baat nahi, kaam seekhna</h3>
+    <p>Humari meetings ka maqsad aapko kaam <strong>seekhana</strong> hai, bhashan dena nahi. Har meeting me aap dekhti hain ki kaam kaise hota hai, aur phir khud karti hain.</p>
+    <div class="live-cols">
+      <div>
+        <h4>Meeting me kya hota hai</h4>
+        <ul>
+          <li><strong>Screen share karke kaam dikhaya jaata hai:</strong> jaise AI se video banana aur editing karna, Canva me design banana.</li>
+          <li><strong>Saath me practice:</strong> aap dekhti nahi, khud karti hain.</li>
+          <li><strong>Live sawal-jawab:</strong> jo samajh na aaye, usi waqt poochh sakti hain.</li>
+          <li><strong>Galtiyan sudharna:</strong> aapka kaam dekh kar batate hain ki kya behtar ho sakta hai.</li>
+          <li><strong>Agla chhota task:</strong> taaki aap agli meeting tak practice karti rahein.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Seekhne ka raasta, step by step</h4>
+        <ol>
+          <li>Basics: kaam ka overall idea aur zaroori tools</li>
+          <li>AI tools: prompt likhna aur AI se content banana</li>
+          <li>Video editing: cutting, text, music, reels ka format</li>
+          <li>Graphics: Canva se posts, thumbnails aur posters</li>
+          <li>Practice projects: seekhi hui skills ko asli kaam me lagana</li>
+        </ol>
+      </div>
+    </div>
+    <div class="live-note"><p><strong>👭 Aap akeli nahi seekhengi.</strong> Meetings aur community me aap bahut si ladkiyon aur mahilaon se judti hain jo AI seekh rahi hain aur video editing kar rahi hain. Kuch ghar aur bachchon ko sambhalte hue seekh rahi hain. Aap ek dusre ke sawal, tips aur hausla share karti hain, isliye raasta kam akela lagta hai.</p></div>
+  </div>
+  <div class="benefits-cta sr"><button class="btn-coral" style="margin:0 auto;" onclick="openFormModal('Support Section')">Ask a Question on WhatsApp</button></div>
 </section>
 
 <!-- FAQ -->
 <section class="faq-sec">
   <div class="faq-header sr">
     <p class="sec-label">FAQ</p>
-    <h2 class="sec-h">Questions <em>Answered</em></h2>
+    <h2 class="sec-h">Frequently Asked <em>Questions</em></h2>
   </div>
   <div class="faq-list sr">
-    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What skills will I learn? <span class="faq-icon">+</span></button><div class="faq-a">Content Creation, Graphic Design, Video Editing, Freelancing, and Online Monetization. High-demand, 100% legitimate work.</div></div>
-    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Is this actually genuine? <span class="faq-icon">+</span></button><div class="faq-a">Yes. 2000+ students earning consistently. The results speak for themselves.</div></div>
-    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How much time do I need? <span class="faq-icon">+</span></button><div class="faq-a">1-2 hours daily is enough. Flexible around your job, studies, or family.</div></div>
-    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">When will I start earning? <span class="faq-icon">+</span></button><div class="faq-a">Most students earn within 30 days. Steady income in 1-2 months.</div></div>
-    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do I need experience? <span class="faq-icon">+</span></button><div class="faq-a">Zero. We start from scratch with step-by-step guidance.</div></div>
-    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What support will I get? <span class="faq-icon">+</span></button><div class="faq-a">Personal WhatsApp mentorship, weekly calls, and an active earner community.</div></div>
-    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Is there a fee? <span class="faq-icon">+</span></button><div class="faq-a">A small investment that covers everything. Zero hidden charges.</div></div>
-    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can I do this with my job? <span class="faq-icon">+</span></button><div class="faq-a">Yes — built for busy people. Learn in your free time, grow at your own pace.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What kind of work will I be doing? <span class="faq-icon">+</span></button><div class="faq-a">Digital Demanding Skills: Like Website Design, Graphics Design, Editing, Monetization, Content Creation, and many more Skills…100% Legitimate</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Is this program legitimate &amp; safe? <span class="faq-icon">+</span></button><div class="faq-a">Genuine training. 1000+ women earning consistently. Verify credentials.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How much time daily? <span class="faq-icon">+</span></button><div class="faq-a">Just 2-3 hours daily. Flexible for everyone.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">When will I start earning? <span class="faq-icon">+</span></button><div class="faq-a">Within 1 month. Sustainable income in 2-3 months.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Any prior experience needed? <span class="faq-icon">+</span></button><div class="faq-a">No experience needed! Step-by-step guidance provided.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What support after joining? <span class="faq-icon">+</span></button><div class="faq-a">Daily mentorship, 24/7 WhatsApp, weekly calls &amp; women-only community.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Any investment required? <span class="faq-icon">+</span></button><div class="faq-a">Nominal fee covers everything. No hidden costs.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can I do this alongside job/studies? <span class="faq-icon">+</span></button><div class="faq-a">Yes! Designed for busy people. Learn in free time.</div></div>
   </div>
 </section>
 
-<!-- CTA -->
+<!-- FINAL CTA -->
 <section class="cta-sec">
-  <div class="cta-inner">
-    <div class="sr">
-      <h2 class="cta-h">One Message.<br/><em>One Decision.</em><br/>One New Life.</h2>
-      <p class="cta-p">Financial freedom doesn't come from waiting. It starts with a single WhatsApp message.</p>
-      <div class="how-block">
-        <div class="how-head">📲 How to Begin</div>
-        <div class="how-line">Message me on WhatsApp with:</div><br/>
-        <div class="how-line"><strong>📝 Name · 🎂 Age · 💼 Profession</strong></div>
-      </div>
-      <!-- CHANGE: client number -->
-      <div class="save-num"><span>📌 Save My Number: <strong>9712282871</strong></span></div>
-      <button class="btn-wa" onclick="openFormModal('Message Button')">📲 Message on WhatsApp Now</button>
-      <div class="expect">
-        <div class="expect-title">Within 24 hours you'll receive:</div>
-        <div class="expect-row"><div class="expect-dot">✓</div>Complete program details</div>
-        <div class="expect-row"><div class="expect-dot">✓</div>Your personal earning roadmap</div>
+  <div class="cta-single sr">
+    <h2 class="cta-h">Ready to <em>Transform</em> Your Life?</h2>
+    <p class="cta-p">Join thousands of women on their journey to financial independence</p>
+    <div class="how-block">
+      <div class="how-head">📲 How to Start?</div>
+      <div class="how-line">Bas mujhe WhatsApp par message karein:</div>
+      <div class="how-grid">
+        <div class="how-chip"><strong>📝 Name:</strong> Full Name</div>
+        <div class="how-chip"><strong>🎂 Age:</strong> Your Age</div>
+        <div class="how-chip"><strong>💼 Profession:</strong> Current Status</div>
       </div>
     </div>
-    <div class="cta-right-box sr" style="transition-delay:.1s">
-      <div class="cta-right-h">Follow the Journey</div>
-      <!-- CHANGE: Instagram username -->
-      <a href="https://www.instagram.com/afreenskillsacedemy" target="_blank" rel="noopener"
-         style="display:flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:white;font-size:14px;font-weight:700;padding:14px;border-radius:14px;text-decoration:none;transition:all 0.3s;margin-bottom:14px;"
-         onmouseover="this.style.opacity='0.88';this.style.transform='translateY(-2px)'"
-         onmouseout="this.style.opacity='1';this.style.transform='translateY(0)'">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-        Follow on Instagram
-      </a>
-      <div style="text-align:center;margin-top:8px;">
-        <a href="#" onclick="openModal('privacyModal');return false;" style="color:var(--text3);font-size:12px;text-decoration:none;" onmouseover="this.style.color='var(--teal)'" onmouseout="this.style.color='var(--text3)'">🔒 Privacy Policy</a>
-      </div>
+    <!-- CHANGE: client number -->
+    <div class="save-num"><span>📌 Save My Number: <strong>9712282871</strong></span></div>
+    <button class="btn-wa" onclick="openFormModal('Final CTA')">Message on WhatsApp Now</button>
+    <div class="expect">
+      <div class="expect-title">⏳ Within 24 hours:</div>
+      <div class="expect-row"><div class="expect-dot">✓</div>📋 Complete Details</div>
+      <div class="expect-row"><div class="expect-dot">✓</div>🗺 Clear Roadmap</div>
     </div>
+  </div>
+</section>
+
+<!-- PRIVACY POLICY -->
+<section id="privacy" class="privacy-sec">
+  <div class="privacy-inner">
+    <h2 class="sec-h">Privacy <em>Policy</em></h2>
+    <p class="pp-date">Last updated: December 2026</p>
+    <p>Your privacy matters to us. This policy explains what information we collect on this website, why we collect it, and how it is used.</p>
+    <h3>1. Information we collect</h3>
+    <ul><li>When you fill in our form: your name, phone number, age, gender and profession.</li><li>Basic website usage information, such as page visits, collected through the Meta Pixel.</li></ul>
+    <h3>2. Why we collect it</h3>
+    <ul><li>To contact you on WhatsApp and share details about our program.</li><li>To understand how our website and advertisements are performing.</li></ul>
+    <h3>3. Where your information goes</h3>
+    <ul><li><strong>Google Sheets:</strong> the details you submit in the form are saved in our Google Sheet.</li><li><strong>WhatsApp:</strong> after you submit the form, a WhatsApp message containing your details opens so you can send it to us.</li><li><strong>Meta Pixel:</strong> a tool from Meta (Facebook/Instagram) that records events such as page visits and leads. We do not send your name or phone number to the Pixel.</li></ul>
+    <h3>4. We do not sell your data</h3>
+    <p>We do not sell or rent your personal information to anyone. It is used only for the purposes above, through the tools named in section 3 (Google, Meta and WhatsApp).</p>
+    <h3>5. How long we keep it</h3>
+    <p>We keep your details for as long as we need to stay in touch with you, or until you ask us to delete them.</p>
+    <h3>6. Your rights</h3>
+    <p>You can ask us at any time to show, correct or delete your information. Message us on WhatsApp at <strong>9712282871</strong> and we will remove your details on request.</p>
+    <h3>7. Age requirement</h3>
+    <p>This program is intended for girls and women aged 18 and above.</p>
+    <h3>8. Changes to this policy</h3>
+    <p>We may update this policy from time to time. The latest version will always be available on this page.</p>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
-  <!-- CHANGE: client name -->
-  <div class="footer-tagline">🌟 Empower with skills • 🌈 Support every vision • 🚀 Dreams to direction</div>
+  <div class="footer-tagline">🌟 Empower her with skills • 🌈 Support her with vision • 🚀 Dreams to direction</div>
   <div class="footer-sign">❤️ With Strength &amp; Sincerity, Afreen Saiyed</div>
+  <div class="footer-sign">👩‍🏫 Empowering Females to Empower</div>
+  <a class="foot-link" href="#privacy">Privacy Policy</a>
   <div class="footer-power">Powered by <strong>AdDestini</strong></div>
-    <div class="footer-power"><strong><br>Disclaimer : </strong>This is an educational skill-training program, not a job offer or income opportunity. We do not guarantee any earnings. Any results shared on this page are individual experiences and are not typical. Your results depend on your own effort, skills and market conditions.
-This site is not a part of the Facebook or Instagram website or Meta Platforms, Inc. and is not endorsed by Meta in any way.</div>
-
+  <div class="footer-power"><strong><br>Disclaimer: </strong>Income figures and success stories shown are examples from individual students. Results vary and earnings are not guaranteed; they depend on your effort, skills and time.<br>This site is not part of Facebook/Meta or endorsed by Meta Platforms, Inc.</div>
 </footer>
 
 <script>
   /* ══ CHANGE FOR EVERY CLIENT ══ */
   const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwlv6shRttKBPG_IagyQnTD7vh6c-nsZ076Uif9AbdB5Q60xK2DuNuw_u-2_SYzoJU/exec';
   const WA_NUMBER = '919712282871';
+  const YOUTUBE_IDS = ['kt2FMsLPkG4','lZo8Y93165I','dwWaAh7UOuE','POTCwm1pRxM'];
   const imgs = [
     'https://i.ibb.co/9kkjVfR6/2-Arshiya.jpg',
     'https://i.ibb.co/DgWh0QQk/3-Arshiya.jpg',
@@ -468,34 +544,38 @@ This site is not a part of the Facebook or Instagram website or Meta Platforms, 
     'https://i.ibb.co/9HKXcMGv/6-Arshiya.jpg'
   ];
 
+  // Videos
+  document.getElementById('videosGrid').innerHTML = YOUTUBE_IDS.map(id=>'<div class="video-slot"><iframe src="https://www.youtube.com/embed/'+id+'" title="Video" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>').join('');
+  // Success stories marquee (list twice for seamless loop)
+  document.getElementById('marquee').innerHTML = imgs.concat(imgs).map((s,i)=>'<div class="tcard"><img src="'+s+'" alt="Success story '+(i%imgs.length+1)+'" loading="lazy"></div>').join('');
+
   function openModal(id){document.getElementById(id).classList.add('active');document.body.style.overflow='hidden';}
   function closeModal(id){document.getElementById(id).classList.remove('active');document.body.style.overflow='';}
   function openFormModal(source){clearForm();document.getElementById('formSource').value=source||'Unknown';openModal('formModal');}
   document.querySelectorAll('.modal-overlay').forEach(o=>{o.addEventListener('click',function(e){if(e.target===this)closeModal(this.id);});});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('formModal');closeModal('privacyModal');}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('formModal');}});
   function clearForm(){['m-name','m-phone','m-age','m-gender','m-profession'].forEach(id=>document.getElementById(id).value='');document.getElementById('formStatus').textContent='';const btn=document.getElementById('sendBtn');btn.disabled=false;btn.textContent='📲 Send to WhatsApp';}
   document.getElementById('m-phone').addEventListener('input',function(){this.value=this.value.replace(/\D/g,'').slice(0,10);});
 
   async function submitForm(){
     const name=document.getElementById('m-name').value.trim(),phone=document.getElementById('m-phone').value.trim(),age=document.getElementById('m-age').value.trim(),gender=document.getElementById('m-gender').value,prof=document.getElementById('m-profession').value,source=document.getElementById('formSource').value;
-    if(!name||!phone||!age||!gender||!prof){document.getElementById('formStatus').style.color='#ef4444';document.getElementById('formStatus').textContent='⚠️ Please fill in all fields.';return;}
-    if(phone.length!==10){document.getElementById('formStatus').style.color='#ef4444';document.getElementById('formStatus').textContent='⚠️ Phone must be 10 digits.';return;}
-    const btn=document.getElementById('sendBtn');btn.disabled=true;btn.textContent='Opening...';document.getElementById('formStatus').textContent='';
+    const st=document.getElementById('formStatus');
+    if(!name||!phone||!age||!gender||!prof){st.style.color='#ef4444';st.textContent='⚠️ Please fill all fields.';return;}
+    if(phone.length!==10){st.style.color='#ef4444';st.textContent='⚠️ Please enter a valid 10-digit phone number.';return;}
+    const btn=document.getElementById('sendBtn');btn.disabled=true;btn.textContent='Opening...';st.textContent='';
     saveToSheet({name,phone,age,gender,profession:prof,source});
     if(typeof fbq!=='undefined')fbq('track','Lead');
-    const msg=`Hello,\n\nI'm interested in your skills coaching.\n\nName: ${name}\nPhone: ${phone}\nAge: ${age}\nGender: ${gender}\nProfession: ${prof}\n\nPlease share next steps. Thank you!`;
+    const msg=`Hello Ma'am,\n\nI am interested in your program. Here are my details:\n\nName: ${name}\nPhone: ${phone}\nAge: ${age}\nGender: ${gender}\nProfession: ${prof}\n\nPlease share next steps. Thank you!`;
     setTimeout(()=>{window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,'_blank');setTimeout(()=>closeModal('formModal'),600);},600);
   }
 
   async function saveToSheet(data){
-    if(!SHEET_URL||SHEET_URL==='YOUR_APPS_SCRIPT_URL_HERE')return;
+    if(!SHEET_URL)return;
     const p='?timestamp='+encodeURIComponent(new Date().toLocaleString('en-IN'))+'&name='+encodeURIComponent(data.name)+'&phone='+encodeURIComponent(data.phone)+'&age='+encodeURIComponent(data.age)+'&gender='+encodeURIComponent(data.gender)+'&profession='+encodeURIComponent(data.profession)+'&source='+encodeURIComponent(data.source);
     const url=SHEET_URL+p;
     try{await fetch(url,{method:'GET',mode:'no-cors'});return;}catch(e){}
     try{await new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=url;setTimeout(r,3000);});}catch(e){}
   }
-
-
 
   function toggleFaq(btn){const item=btn.closest('.faq-item'),isOpen=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));if(!isOpen)item.classList.add('open');}
 
@@ -507,11 +587,9 @@ This site is not a part of the Facebook or Instagram website or Meta Platforms, 
     function tick(now){const p=Math.min((now-start)/duration,1);el.textContent=prefix+Math.floor(ease(p)*target).toLocaleString('en-IN')+suffix;if(p<1)requestAnimationFrame(tick);}
     requestAnimationFrame(tick);
   }
-
   const srObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.counter').forEach(animateCounter);srObs.unobserve(e.target);}});},{threshold:0.12});
   document.querySelectorAll('.sr').forEach(el=>srObs.observe(el));
   const cObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){animateCounter(e.target);cObs.unobserve(e.target);}});},{threshold:0.4});
   document.querySelectorAll('.counter').forEach(el=>{if(!el.closest('.sr'))cObs.observe(el);});
 </script>
-</body>
-</html>
+</body></html>
